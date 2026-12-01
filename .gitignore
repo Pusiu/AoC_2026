@@ -1,0 +1,6 @@
+# AoC asks not to publish puzzle inputs
+/Inputs/
+cookie.txt
+bin/
+obj/
+.vs/

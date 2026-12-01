@@ -1,0 +1,15 @@
+<Project>
+  <!--
+    Imported by the year's .csproj.
+    - Bakes the project directory into the assembly so Inputs/ resolves to the source
+      folder no matter where the binary runs from (no ..\..\..\ guessing).
+    - Adds `global using Aoc.Harness;` so day files need no using directive.
+  -->
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+      <_Parameter1>AocProjectDir</_Parameter1>
+      <_Parameter2>$(MSBuildProjectDirectory)</_Parameter2>
+    </AssemblyAttribute>
+    <Using Include="Aoc.Harness" />
+  </ItemGroup>
+</Project>
